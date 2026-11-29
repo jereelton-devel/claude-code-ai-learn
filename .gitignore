@@ -1,0 +1,15 @@
+# IDE (configurações locais, contêm caminhos da máquina)
+.idea/
+.vscode/
+
+# Segredos e configurações locais
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+/CLAUDE.local.md
+
+# Sistema
+.DS_Store
+Thumbs.db

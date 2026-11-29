@@ -1,0 +1,59 @@
+# Nível 90: IA aplicada (Claude API, RAG e evals)
+
+**Duração:** 2–3 semanas · **Pré-requisito:** nível 80 · **Material:** [`../claude-ai-learn.md §11`](../claude-ai-learn.md), [`../boilerplates/rag/rag-design-template.md`](../boilerplates/rag/rag-design-template.md), [`../claude-ai-cost.md §3`](../claude-ai-cost.md)
+
+> 💰 A API é cobrada **à parte do Pro** (console.anthropic.com). Com Haiku e Sonnet e pouco volume, este nível custa poucos dólares. Defina um limite de gastos no Console.
+
+## Objetivos
+- [ ] Usar a Claude API pelo SDK oficial (mensagens, streaming, tool use, saída estruturada, prompt caching)
+- [ ] Projetar e implementar um RAG com busca híbrida e citações
+- [ ] **Avaliar** sistemas de IA com evals (sem eval, não há melhoria mensurável)
+- [ ] Estimar e controlar custo em produção
+
+## Teoria essencial
+- **Claude Code × Claude API:** o Claude Code é *você usando a IA para programar*. A API é *o seu produto usando a IA*.
+- **Elementos da API:** `messages`, `system`, `tools` (o modelo pede para chamar suas funções), `output_config.format` (JSON garantido), `cache_control` (reaproveitar o prefixo e economizar).
+- **Escolha de modelo no produto:** Haiku 5.5 para volume e classificação, Sonnet 5.5 como padrão, Opus 5.5 para raciocínio difícil.
+- **RAG:** veja `learn §11`. Comece pela seção 0 do template: talvez contexto longo com cache resolva.
+- **Evals:** um conjunto fixo de entradas, saídas esperadas e uma métrica. Mudou o prompt? Rode o eval. Melhorou? Só agora é verdade.
+
+## Exercícios
+### E90.1: Primeira chamada
+Crie uma chave no Console, guarde-a em variável de ambiente e peça ao Claude Code:
+*"Usando o SDK oficial da Anthropic em `<linguagem>`, crie `taskflow/ai/client` com uma função que resume uma tarefa."*
+Rode e confira o `usage` retornado (tokens de entrada e saída).
+
+### E90.2: Saída estruturada + tool use
+- **Classificador:** dado o texto de uma nova tarefa, retornar em JSON `{prioridade, etiquetas[], estimativa_horas}`.
+- **Tool use:** um assistente que responde *"quais tarefas atrasadas tenho?"* chamando uma ferramenta `listar_tarefas` do TaskFlow.
+
+### E90.3: Projeto do RAG
+Preencha `rag-design-template.md` para "**perguntar sobre o histórico do projeto**" (tarefas, comentários e specs em `docs/specs/`). Decida na seção 0: RAG, contexto longo ou busca agêntica? Justifique.
+
+### E90.4: Implementar o RAG
+1. Ingestão: tarefas, comentários e specs → chunks com metadados
+2. Embeddings + pgvector (no Postgres que você já tem)
+3. Busca híbrida (vetor + texto completo do Postgres)
+4. Geração com citações e "não sei" quando não houver resposta
+5. Endpoint `/ask` e comando de CLI `taskflow ask "..."`
+
+### E90.5: Evals
+1. Crie 30 perguntas com a resposta e a fonte esperadas (incluindo 5 **sem resposta** na base).
+2. Script de eval: mede recall@5 (a fonte certa veio?) e % de respostas corretas (revisão manual ou LLM-juiz).
+3. Rode a linha de base, mude **uma** coisa (tamanho do chunk, top-k, prompt), rode de novo e registre numa tabela.
+
+### E90.6: Custo
+Calcule o custo por pergunta (tokens × preço) e projete para 1.000 perguntas/dia. Aplique prompt caching e meça a economia.
+
+### E90.7: RAG via MCP
+Exponha `/ask` como ferramenta no seu `taskflow-mcp` (nível 70) e use-o dentro do Claude Code.
+
+## Entregável
+TaskFlow com classificador, assistente com tool use, `/ask` com RAG e citações, suíte de eval com histórico de resultados e uma planilha de custo. Tag `nivel-90`.
+
+## Critérios de aprovação
+- [ ] Faço chamadas à API com streaming, tools, saída estruturada e cache
+- [ ] Sei justificar RAG, contexto longo ou busca agêntica para um caso real
+- [ ] Meu RAG cita fontes e diz "não sei"
+- [ ] Toda mudança no RAG foi medida pelo eval
+- [ ] Sei estimar o custo mensal de uma funcionalidade de IA
