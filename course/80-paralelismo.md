@@ -49,7 +49,7 @@ No diário: quanto tempo economizou (ou perdeu)? Quantos conflitos houve? Quanto
 TaskFlow com as 3 features integradas, histórico mostrando as branches paralelas e o merge, e worktrees limpas. Tag `nivel-80`.
 
 ## Critérios de aprovação
-- [ ] Sei avaliar se uma tarefa é paralelizável
-- [ ] Produzi a matriz de conflitos antes de paralelizar
-- [ ] Integrei 3 branches de agentes com a suíte verde
-- [ ] Conheço o custo do paralelismo e sei quando **não** usar
+- [ ] Avaliar se uma tarefa é paralelizável
+- [ ] Matriz de conflitos produzida antes de paralelizar
+- [ ] 3 branches de agentes integradas com a suíte verde
+- [ ] Conhecer o custo do paralelismo e saber quando **não** usar

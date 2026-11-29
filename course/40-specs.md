@@ -39,7 +39,7 @@ No meio da feature 2, invente uma mudança de requisito ("prazo agora tem hora, 
 Duas specs em `docs/specs/` com status 🏁 Concluída, as features implementadas e 100% dos critérios de aceite com teste. Tag `nivel-40`.
 
 ## Critérios de aprovação
-- [ ] Minhas specs não têm critérios vagos ("deve ser rápido" → "p95 < 200 ms")
+- [ ] As specs não têm critérios vagos ("deve ser rápido" → "p95 < 200 ms")
 - [ ] Todo critério de aceite tem teste
-- [ ] Atualizo a spec antes do código quando o requisito muda
-- [ ] Sei decidir quando usar task-template e quando usar spec-template
+- [ ] A spec é atualizada antes do código quando o requisito muda
+- [ ] Decidir quando usar task-template e quando usar spec-template

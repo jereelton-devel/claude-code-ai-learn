@@ -44,8 +44,8 @@ Escolha uma resposta da IA nesta semana que estava **errada ou subótima** e doc
 TaskFlow com cobertura ≥ 80% no domínio, lint configurado, 3 bugs corrigidos com testes de regressão e histórico de commits em Conventional Commits. Tag `nivel-30`.
 
 ## Critérios de aprovação
-- [ ] Sigo as 6 fases sem pular "Verificar"
+- [ ] Seguir as 6 fases sem pular "Verificar"
 - [ ] Todo bug corrigido tem teste de regressão
-- [ ] Sei conduzir TDD com a IA
-- [ ] `/review` faz parte da minha rotina antes do commit
-- [ ] Identifiquei e documentei pelo menos 1 erro da IA
+- [ ] Conduzir TDD com a IA
+- [ ] `/review` faz parte da rotina antes do commit
+- [ ] Pelo menos 1 erro da IA identificado e documentado

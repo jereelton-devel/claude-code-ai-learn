@@ -25,7 +25,7 @@ Rode e confira o `usage` retornado (tokens de entrada e saída).
 
 ### E90.2: Saída estruturada + tool use
 - **Classificador:** dado o texto de uma nova tarefa, retornar em JSON `{prioridade, etiquetas[], estimativa_horas}`.
-- **Tool use:** um assistente que responde *"quais tarefas atrasadas tenho?"* chamando uma ferramenta `listar_tarefas` do TaskFlow.
+- **Tool use:** um assistente que responde *"quais tarefas estão atrasadas?"* chamando uma ferramenta `listar_tarefas` do TaskFlow.
 
 ### E90.3: Projeto do RAG
 Preencha `rag-design-template.md` para "**perguntar sobre o histórico do projeto**" (tarefas, comentários e specs em `docs/specs/`). Decida na seção 0: RAG, contexto longo ou busca agêntica? Justifique.
@@ -52,8 +52,8 @@ Exponha `/ask` como ferramenta no seu `taskflow-mcp` (nível 70) e use-o dentro 
 TaskFlow com classificador, assistente com tool use, `/ask` com RAG e citações, suíte de eval com histórico de resultados e uma planilha de custo. Tag `nivel-90`.
 
 ## Critérios de aprovação
-- [ ] Faço chamadas à API com streaming, tools, saída estruturada e cache
-- [ ] Sei justificar RAG, contexto longo ou busca agêntica para um caso real
-- [ ] Meu RAG cita fontes e diz "não sei"
+- [ ] Fazer chamadas à API com streaming, tools, saída estruturada e cache
+- [ ] Justificar RAG, contexto longo ou busca agêntica para um caso real
+- [ ] O RAG cita fontes e responde "não sei" quando apropriado
 - [ ] Toda mudança no RAG foi medida pelo eval
-- [ ] Sei estimar o custo mensal de uma funcionalidade de IA
+- [ ] Estimar o custo mensal de uma funcionalidade de IA

@@ -48,7 +48,7 @@ Pegue o agente que teve o pior resultado e melhore o prompt dele (processo, regr
 TaskFlow com `.claude/agents/` (pelo menos 4 agentes adaptados e 1 criado do zero) e a feature comentários entregue pelo pipeline. Tag `nivel-50`.
 
 ## Critérios de aprovação
-- [ ] Sei decidir entre fazer direto e delegar
-- [ ] Meus agentes têm description com gatilho, ferramentas mínimas, modelo adequado e formato de saída
-- [ ] Rodei um pipeline completo de 4 agentes
-- [ ] Melhorei um agente com base em evidência
+- [ ] Decidir entre fazer direto e delegar
+- [ ] Os agentes têm description com gatilho, ferramentas mínimas, modelo adequado e formato de saída
+- [ ] Pipeline completo de 4 agentes executado
+- [ ] Pelo menos um agente melhorado com base em evidência

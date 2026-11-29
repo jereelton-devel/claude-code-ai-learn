@@ -51,9 +51,9 @@ Peça ao Claude: *"Crie a estrutura mínima de um projeto `<sua stack>` chamado 
 Repositório `taskflow` com `/health`, um teste passando e a tag `nivel-00`.
 
 ## Critérios de aprovação
-- [ ] Sei explicar, com minhas palavras: token, contexto, agente, cache, limite de 5h
-- [ ] Sei qual modelo usar para tarefas simples e para complexas, e por quê
-- [ ] Sei onde ver meu consumo
+- [ ] Explicar com as próprias palavras: token, contexto, agente, cache, limite de 5h
+- [ ] Escolher o modelo para tarefas simples e para complexas, justificando a escolha
+- [ ] Consultar o próprio consumo
 - [ ] Projeto inicial commitado e funcionando
 
 ## Erros comuns

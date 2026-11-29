@@ -62,14 +62,14 @@ Construa **do zero, sozinho e com IA**, um sistema novo (fora do TaskFlow) em **
 Sugestões de tema: sistema de reservas, controle financeiro pessoal com categorização por IA, base de conhecimento interna com RAG, monitor de preços.
 
 ## Critérios de aprovação (proficiência)
-- [ ] Entrego software confiável com IA de forma **previsível e repetível**
-- [ ] Automatizei IA no CI com controle de custo e segurança
-- [ ] Meu plugin funciona em um projeto novo
-- [ ] Escrevi uma política de IA aplicável a um time
+- [ ] Entregar software confiável com IA de forma **previsível e repetível**
+- [ ] IA automatizada no CI com controle de custo e segurança
+- [ ] O plugin funciona em um projeto novo
+- [ ] Política de IA aplicável a um time escrita
 - [ ] Projeto final concluído e apresentado
 - [ ] Pontuação ≥ 4 em todas as competências da [`avaliacao.md`](avaliacao.md)
 
 ## Depois do 100
 - Contribua com um servidor MCP ou skill open source.
 - Acompanhe as notas de versão do Claude Code (`claude update`, changelog) e revise seus boilerplates a cada trimestre.
-- Mentore alguém pelo curso: ele também é seu.
+- Mentore outras pessoas pelo curso: ensinar consolida o aprendizado.

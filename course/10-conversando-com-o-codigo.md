@@ -41,17 +41,17 @@ Compare: qualidade, testes, aderência e quantidade de idas e vindas. Registre n
 
 ### E10.5: Entender antes de mudar
 Escolha um projeto open source pequeno (no GitHub) e, **sem editar**, peça:
-*"Explique a arquitetura, o fluxo de uma requisição e onde eu adicionaria a feature X. Cite arquivo:linha."*
+*"Explique a arquitetura, o fluxo de uma requisição e onde a feature X deveria ser adicionada. Cite arquivo:linha."*
 Confira as citações abrindo os arquivos: a IA acertou?
 
 ## Entregável
 TaskFlow com CRUD de tarefas em memória e campo `status`, com testes. Tag `nivel-10`.
 
 ## Critérios de aprovação
-- [ ] Uso o template de prompt sem precisar consultar
-- [ ] Uso o plan mode naturalmente antes de mudanças com mais de 2 arquivos
-- [ ] Sei quando usar `/clear`, `/compact` e `/rewind`
-- [ ] Verifiquei pelo menos uma vez que a IA errou uma citação ou explicação, e corrigi
+- [ ] Usar o template de prompt sem consultá-lo
+- [ ] Usar o plan mode naturalmente antes de mudanças com mais de 2 arquivos
+- [ ] Saber quando usar `/clear`, `/compact` e `/rewind`
+- [ ] Ter identificado e corrigido pelo menos um erro de citação ou explicação da IA
 
 ## Desafio extra
 Escreva 5 prompts próprios para tarefas que você faz no trabalho e acrescente-os ao `prompt-templates.md`.

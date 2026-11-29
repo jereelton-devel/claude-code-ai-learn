@@ -5,11 +5,11 @@ Avalie-se ao final de cada nível (de 1 a 5) em cada competência. Seja honesto:
 ## Escala
 | Nota | Significado |
 |---|---|
-| 1 | Nunca fiz / não entendo |
-| 2 | Fiz com o material aberto, passo a passo |
-| 3 | Faço sozinho em casos simples |
-| 4 | Faço sozinho em casos reais e sei explicar o porquê |
-| 5 | Ensino, adapto e resolvo problemas novos |
+| 1 | Nunca praticado / sem entendimento |
+| 2 | Executado com o material aberto, passo a passo |
+| 3 | Executa com autonomia em casos simples |
+| 4 | Executa com autonomia em casos reais e explica o porquê |
+| 5 | Ensina, adapta e resolve problemas novos |
 
 ## Competências e nível alvo
 
@@ -36,7 +36,7 @@ Competência mais fraca: ____  Plano para melhorar: ____
 ```
 
 ## Perguntas de verificação por nível
-Responda em voz alta, sem consultar. Se travar, revise o nível.
+Responda em voz alta, sem consultar. Em caso de dúvida, revise o nível.
 
 | Nível | Pergunta |
 |---|---|

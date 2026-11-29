@@ -45,6 +45,6 @@ TaskFlow com CLAUDE.md, AGENTS.md e `.gitignore` atualizados, persistência em S
 
 ## Critérios de aprovação
 - [ ] CLAUDE.md com menos de 80 linhas, contendo comandos, convenções, limites e armadilhas
-- [ ] As 3 regras são seguidas sem eu precisar lembrar
-- [ ] Sei explicar a hierarquia de memória
-- [ ] Medi e reduzi o contexto inicial
+- [ ] As 3 regras são seguidas sem precisar lembrar o Claude
+- [ ] Explicar a hierarquia de memória
+- [ ] Contexto inicial medido e reduzido

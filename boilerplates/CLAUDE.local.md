@@ -5,7 +5,7 @@
 - Porta da aplicação: `<3000>`
 - Branch de trabalho atual: `<feature/...>`
 
-## Como prefiro trabalhar
+## Preferências de trabalho
 - Respostas em português, diretas e sem rodeios.
 - Mostre o plano antes de mudanças grandes.
 - Prefira modelos econômicos: use subagentes Haiku para buscas.

@@ -30,7 +30,7 @@ Existem duas formas de pagar pelo Claude Code:
 | Plano | Preço/mês | Uso | Claude Code | Modelos |
 |---|---|---|---|---|
 | Free | $0 | Limitado (5h + semanal) | ❌ | Sonnet, Haiku |
-| **Pro (seu plano)** | **$20** (ou **$17/mês** no anual, $200 à vista) | Base de referência (1x) | ✅ | Opus, Sonnet, Haiku; Fable só com créditos de uso |
+| **Pro** | **$20** (ou **$17/mês** no anual, $200 à vista) | Base de referência (1x) | ✅ | Opus, Sonnet, Haiku; Fable só com créditos de uso |
 | Max | $100 | 5x o Pro (5h + semanal) | ✅ | + Fable até 50% do limite semanal |
 | Ultra | $200 | Sem limite de 5h; 10x o Pro por semana | ✅ | + Fable até 50% do limite semanal |
 | Team (assento padrão) | $25 ($20 no anual) | Um pouco mais que o Pro | ✅ | Opus, Sonnet, Haiku |
@@ -86,9 +86,9 @@ Como ler a tabela:
 
 ---
 
-## 6. Recomendação de custo-benefício para você (Pro)
+## 6. Recomendação de custo-benefício (plano Pro)
 
-**Fique no Pro ($17/mês no plano anual)**. Para estudo, pesquisa e desenvolvimento individual, é de longe a opção com melhor custo-benefício. Para render mais:
+**O Pro ($17/mês no plano anual) é a opção recomendada.** Para estudo, pesquisa e desenvolvimento individual, é de longe a opção com melhor custo-benefício. Para render mais:
 
 1. **Escolha o modelo pela tarefa**: use **Sonnet 5.5** no dia a dia e troque para **Opus 5.5** (`/model`) só em problemas difíceis. O Opus consome a cota bem mais rápido.
 2. **Reduza o esforço**: `claude --effort low` ou `medium` resolve tarefas simples com menos tokens de raciocínio.

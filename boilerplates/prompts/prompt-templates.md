@@ -100,8 +100,8 @@ Liste os achados por severidade, com arquivo:linha e cenário de falha.
 
 ## 11. Pesquisa técnica / decisão
 ```text
-Preciso decidir entre <opção A> e <opção B> para <problema>.
-Compare em: complexidade, desempenho, custo, manutenção e compatibilidade com o nosso stack (@package.json).
+Decisão: <opção A> ou <opção B> para <problema>.
+Compare em: complexidade, desempenho, custo, manutenção e compatibilidade com o stack do projeto (@package.json).
 Termine com uma recomendação e o porquê. Não implemente.
 ```
 

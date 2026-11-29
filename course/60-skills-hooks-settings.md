@@ -52,7 +52,7 @@ Escreva no diário: quais regras do seu CLAUDE.md deveriam virar hook? Migre pel
 TaskFlow com 4 skills do boilerplate + 1 skill própria (com script), `settings.json` com permissões e 3 hooks funcionando. Tag `nivel-60`.
 
 ## Critérios de aprovação
-- [ ] Sei escolher entre CLAUDE.md, skill, agente e hook para cada necessidade
-- [ ] Minha skill própria funciona via `/nome` e via pedido em linguagem natural
+- [ ] Escolher entre CLAUDE.md, skill, agente e hook para cada necessidade
+- [ ] A skill própria funciona via `/nome` e via pedido em linguagem natural
 - [ ] Um hook PreToolUse bloqueia uma ação proibida
-- [ ] Trabalho com menos pedidos de permissão sem perder a segurança
+- [ ] Menos pedidos de permissão, sem perder a segurança

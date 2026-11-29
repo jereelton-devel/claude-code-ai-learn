@@ -1,6 +1,6 @@
 # Projeto prático: TaskFlow
 
-Um único projeto que **cresce com você** do nível 0 ao 100. No fim, você terá um portfólio real construído com IA, com histórico de commits e tags por nível.
+Um único projeto que **evolui a cada nível**, do 0 ao 100. Ao final, o resultado é um portfólio real construído com IA, com histórico de commits e tags por nível.
 
 ## O que é
 **TaskFlow** é um gerenciador de tarefas e projetos para times pequenos:

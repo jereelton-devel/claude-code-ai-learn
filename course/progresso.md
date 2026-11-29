@@ -28,7 +28,7 @@ Progresso: [□□□□□□□□□□□] 0/11
 | | | | | |
 
 ## Banco de erros da IA (C12: senso crítico)
-| Data | Nível | O que a IA errou | Como percebi | Como evitei depois |
+| Data | Nível | O que a IA errou | Como foi percebido | Como evitar |
 |---|---|---|---|---|
 | | | | | |
 
@@ -36,9 +36,9 @@ Progresso: [□□□□□□□□□□□] 0/11
 <!-- Uma entrada por sessão de estudo. Copie o modelo abaixo. -->
 
 ### AAAA-MM-DD · Nível __ · Exercício __
-- **Fiz:**
-- **Aprendi:**
-- **Errei / a IA errou:**
+- **Atividades:**
+- **Aprendizados:**
+- **Erros (próprios e da IA):**
 - **Consumo:** (`/usage`)
 - **Próximo passo:**
 

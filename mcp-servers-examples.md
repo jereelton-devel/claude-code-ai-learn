@@ -132,7 +132,7 @@ claude mcp add --transport http figma https://mcp.figma.com/mcp
 # Ou o servidor do app desktop (ative-o nas preferências do Figma)
 claude mcp add --transport http figma-desktop http://127.0.0.1:3845/mcp
 ```
-Prompt: *"Implemente o componente do frame selecionado usando nossos componentes em src/ui"*.
+Prompt: *"Implemente o componente do frame selecionado usando os componentes existentes em src/ui"*.
 
 ### 3.10 Supabase
 ```bash
@@ -209,7 +209,7 @@ Quando um sistema interno (API da empresa, base de conhecimento) não tem servid
 ```python
 from mcp.server.fastmcp import FastMCP
 
-mcp = FastMCP("minha-api")
+mcp = FastMCP("api-interna")
 
 @mcp.tool()
 def buscar_cliente(cpf: str) -> dict:
@@ -220,6 +220,6 @@ if __name__ == "__main__":
     mcp.run()
 ```
 ```bash
-claude mcp add minha-api -- uv run servidor.py
+claude mcp add api-interna -- uv run servidor.py
 ```
 - É uma ótima forma de fazer **RAG via MCP**: um servidor que expõe uma ferramenta `buscar_documentos(pergunta)` sobre o seu vector DB.

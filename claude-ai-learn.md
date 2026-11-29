@@ -196,8 +196,8 @@ git branch -d feature/login                          # (após merge)
 ### Com o Claude Code
 ```bash
 claude -w                 # cria uma worktree automática para a sessão
-claude -w minha-feature   # com nome
-claude -w minha-feature --tmux   # e abre em uma sessão tmux
+claude -w nova-feature   # com nome
+claude -w nova-feature --tmux   # e abre em uma sessão tmux
 ```
 Dentro de uma sessão também dá para pedir: *"trabalhe nisso numa worktree"*. Subagentes podem rodar com `isolation: worktree`, e cada um recebe a própria cópia, que é limpa automaticamente se não houver mudanças.
 
