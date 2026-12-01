@@ -11,6 +11,14 @@ Ferramentas de IA para programação evoluem rápido, e usá-las bem exige mais 
 
 Todo o conteúdo está em português e em Markdown.
 
+## Mapa dos componentes
+
+![Anatomia de um assistente de IA para desenvolvimento: fundamentos, LLM, agente, extensões, contexto e resultado](diagrams/ia-componentes.drawio.svg)
+
+Leia o diagrama de cima para baixo. Cada camada se apoia na anterior. As extensões (specs, skills, MCP, memória) só têm efeito quando entram no **contexto**, e é o contexto que alimenta cada chamada ao modelo.
+
+> O arquivo `diagrams/ia-componentes.drawio.svg` traz o modelo do draw.io embutido. Abra-o no [draw.io](https://app.diagrams.net) ou na extensão *Draw.io Integration* do VS Code para editar. Ao salvar, o SVG é atualizado e o README passa a mostrar a nova versão.
+
 ## Estrutura
 
 ```
@@ -30,6 +38,7 @@ Todo o conteúdo está em português e em Markdown.
 │   ├── scripts/worktree.sh    ← gerenciador de git worktrees
 │   └── rag/                   ← modelo de design de RAG
 ├── course/                    ← curso do 0 ao 100 (11 níveis + projeto prático)
+├── diagrams/                  ← diagramas editáveis no draw.io (.drawio.svg)
 └── sessions.md                ← registro das sessões do Claude Code usadas aqui
 ```
 
