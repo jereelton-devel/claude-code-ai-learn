@@ -54,7 +54,7 @@ Teste: ele é chamado automaticamente quando a `description` combina com a taref
 - **Nome:** 
 - **`description`:** 
 - **Ferramentas e modelo:** 
-- **Foi chamado automaticamente?:** 
+- **Foi chamado automaticamente?** 
 
 ### E50.4: Pipeline com delegação
 Feature **comentários em tarefas**:

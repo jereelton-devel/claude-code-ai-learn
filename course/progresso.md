@@ -1,6 +1,6 @@
 # Progresso
 
-**Início:** 01/12/2026 · **Stack escolhida:** Python 3.12 + FastAPI · **Meta de conclusão:** 30/12/2026
+**Início:** ___ · **Stack escolhida:** ___ · **Meta de conclusão:** ___
 
 ## Onde registrar cada coisa
 
@@ -21,7 +21,7 @@ Legenda: ⬜ não iniciado · 🟡 em andamento · ✅ aprovado (todos os crité
 
 | Nível | Módulo | Status | Início | Fim | Exercícios | Nota na competência principal | Tag |
 |---|---|---|---|---|---|---|---|
-| 0 | [Fundamentos](00-fundamentos.md) | 🟡 | 01/12/2026 | | 5/5 (com pendências) | C1: | `nivel-00` ✔ |
+| 0 | [Fundamentos](00-fundamentos.md) | ⬜ | | | 0/5 | C1: | `nivel-00` |
 | 10 | [Conversando com o código](10-conversando-com-o-codigo.md) | ⬜ | | | 0/5 | C2: | `nivel-10` |
 | 20 | [Memória e contexto](20-memoria-e-contexto.md) | ⬜ | | | 0/5 | C3: | `nivel-20` |
 | 30 | [Fluxo profissional](30-fluxo-profissional.md) | ⬜ | | | 0/6 | C4: | `nivel-30` |
@@ -42,7 +42,7 @@ Rode `/usage` no fim da semana e copie os números.
 
 | Semana | Modelo mais usado | % da cota semanal usada | Vezes que atingi o limite de 5h | Gasto na API (US$) | Observação |
 |---|---|---|---|---|---|
-| 01/12 a 07/12 | Opus 5.5 (padrão) | | | — | |
+| | | | | | |
 
 ## Banco de erros da IA (C12: senso crítico)
 Uma linha por erro. É a fonte para o E30.6 e o E100.5.
@@ -54,4 +54,4 @@ Uma linha por erro. É a fonte para o E30.6 e o E100.5.
 ## Diário
 Uma linha por sessão, a mais recente no topo. Formato: **data** · nível/exercícios · tempo · o que aprendi · próximo passo.
 
-- **2026-12-01** · Nível 0, E0.1 a E0.5 · tempo: __ · aprendi: __ · próximo: completar as pendências do Nível 0 (marcadas com ⚠️ no módulo)
+- **AAAA-MM-DD** · Nível __, E__ · tempo: __ · aprendi: __ · próximo: __

@@ -51,7 +51,7 @@ Peça uma feature **sem mencionar as regras** e verifique se foram seguidas. Se 
 #### ✍️ Resposta
 
 - **Preferências no `~/.claude/CLAUDE.md`:** 
-- **`CLAUDE.local.md` está no `.gitignore`?:** 
+- **`CLAUDE.local.md` está no `.gitignore`?** 
 
 ### E20.4: Dieta de contexto
 1. Rode `/context` e anote a ocupação inicial (sistema, ferramentas, memória).
@@ -76,8 +76,8 @@ Peça (usando o CLAUDE.md atualizado): *"Migre o armazenamento em memória para 
 
 #### ✍️ Resposta
 
-- **As 3 regras foram aplicadas?:** 
-- **Testes passando?:** 
+- **As 3 regras foram aplicadas?** 
+- **Testes passando?** 
 - **O que a IA errou:** 
 
 ## Entregável

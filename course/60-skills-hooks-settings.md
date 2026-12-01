@@ -47,7 +47,7 @@ Inclua um script em `scripts/` dentro da pasta da skill.
 
 - **Nome e rotina que automatiza:** 
 - **Script incluído:** 
-- **Funciona via `/nome`? E via pedido em linguagem natural?:** 
+- **Funciona via `/nome`? E via pedido em linguagem natural?** 
 
 ### E60.3: Permissões
 1. Rode `/permissions` e veja o que já está liberado.
@@ -58,7 +58,7 @@ Inclua um script em `scripts/` dentro da pasta da skill.
 
 - **O que já estava liberado:** 
 - **Regras de `allow`, `ask` e `deny`:** 
-- **O `deny` bloqueou a leitura do `.env`?:** 
+- **O `deny` bloqueou a leitura do `.env`?** 
 
 ### E60.4: Hooks
 Implemente e teste:

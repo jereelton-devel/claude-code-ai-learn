@@ -36,7 +36,7 @@ Conecte o Context7. Peça para usar a doc atual do seu framework ao implementar 
 #### ✍️ Resposta
 
 - **Tarefa:** 
-- **Com Context7 × sem: houve API desatualizada?:** 
+- **Com Context7 × sem: houve API desatualizada?** 
 
 ### E70.3: Postgres
 1. Suba o Postgres com Docker e migre o TaskFlow de SQLite para Postgres (com spec).
@@ -45,7 +45,7 @@ Conecte o Context7. Peça para usar a doc atual do seu framework ao implementar 
 
 #### ✍️ Resposta
 
-- **Usuário só de leitura criado?:** 
+- **Usuário só de leitura criado?** 
 - **Índices sugeridos:** 
 - **Prova do `EXPLAIN` (antes × depois):** 
 
