@@ -1,45 +1,57 @@
-# Progresso e diário de estudo
+# Progresso
 
-**Início:** ____/____/______ · **Stack escolhida:** ________ · **Meta de conclusão:** ____/____/______
+**Início:** 01/12/2026 · **Stack escolhida:** Python 3.12 + FastAPI · **Meta de conclusão:** 30/12/2026
+
+## Onde registrar cada coisa
+
+| O quê | Onde | Quando |
+|---|---|---|
+| Respostas dos exercícios: saídas de comandos, comparações, explicações | No próprio módulo (`NN-*.md`), no bloco **✍️ Resposta** de cada exercício | Durante o exercício |
+| Pergunta de verificação, explicações e autoavaliação | Seção **✍️ Fechamento do nível**, no fim do módulo | Ao terminar o nível |
+| Andamento geral | [Painel](#painel), abaixo | Ao concluir um exercício ou um nível |
+| Consumo da cota | [Registro de consumo](#registro-de-consumo) | 1 vez por semana (rode `/usage`) |
+| Erros da IA | [Banco de erros](#banco-de-erros-da-ia-c12-senso-crítico) | Sempre que perceber um |
+| Sessões de estudo | [Diário](#diário) | No fim de cada sessão: 1 linha |
+
+> Este arquivo é só o **resumo**. Os detalhes ficam nos módulos.
 
 ## Painel
 
-| Nível | Módulo | Início | Fim | Tag | Exercícios | Critérios ✅ | Autoavaliação |
+Legenda: ⬜ não iniciado · 🟡 em andamento · ✅ aprovado (todos os critérios marcados no módulo)
+
+| Nível | Módulo | Status | Início | Fim | Exercícios | Nota na competência principal | Tag |
 |---|---|---|---|---|---|---|---|
-| 0 | Fundamentos | | | `nivel-00` | 0/5 | ⬜ | |
-| 10 | Conversando com o código | | | `nivel-10` | 0/5 | ⬜ | |
-| 20 | Memória e contexto | | | `nivel-20` | 0/5 | ⬜ | |
-| 30 | Fluxo profissional | | | `nivel-30` | 0/6 | ⬜ | |
-| 40 | Specs | | | `nivel-40` | 0/5 | ⬜ | |
-| 50 | Subagentes | | | `nivel-50` | 0/5 | ⬜ | |
-| 60 | Skills, hooks e settings | | | `nivel-60` | 0/5 | ⬜ | |
-| 70 | MCP | | | `nivel-70` | 0/6 | ⬜ | |
-| 80 | Paralelismo | | | `nivel-80` | 0/5 | ⬜ | |
-| 90 | IA aplicada (RAG) | | | `nivel-90` | 0/7 | ⬜ | |
-| 100 | Especialista + capstone | | | `nivel-100` | 0/6 | ⬜ | |
+| 0 | [Fundamentos](00-fundamentos.md) | 🟡 | 01/12/2026 | | 5/5 (com pendências) | C1: | `nivel-00` ✔ |
+| 10 | [Conversando com o código](10-conversando-com-o-codigo.md) | ⬜ | | | 0/5 | C2: | `nivel-10` |
+| 20 | [Memória e contexto](20-memoria-e-contexto.md) | ⬜ | | | 0/5 | C3: | `nivel-20` |
+| 30 | [Fluxo profissional](30-fluxo-profissional.md) | ⬜ | | | 0/6 | C4: | `nivel-30` |
+| 40 | [Specs](40-specs.md) | ⬜ | | | 0/5 | C5: | `nivel-40` |
+| 50 | [Subagentes](50-subagentes.md) | ⬜ | | | 0/5 | C6: | `nivel-50` |
+| 60 | [Skills, hooks e settings](60-skills-hooks-settings.md) | ⬜ | | | 0/5 | C7: | `nivel-60` |
+| 70 | [MCP](70-mcp.md) | ⬜ | | | 0/6 | C8: | `nivel-70` |
+| 80 | [Paralelismo](80-paralelismo.md) | ⬜ | | | 0/5 | C9: | `nivel-80` |
+| 90 | [IA aplicada (RAG)](90-ia-aplicada-rag.md) | ⬜ | | | 0/7 | C10: | `nivel-90` |
+| 100 | [Especialista + capstone](100-especialista.md) | ⬜ | | | 0/6 | C1–C12: | `nivel-100` |
 
 ```
-Progresso: [□□□□□□□□□□□] 0/11
+Níveis aprovados: [□□□□□□□□□□□] 0/11
 ```
 
 ## Registro de consumo
-| Semana | Modelo mais usado | Vezes que atingi o limite de 5h | Gasto na API (US$) | Observação |
-|---|---|---|---|---|
-| | | | | |
+Rode `/usage` no fim da semana e copie os números.
+
+| Semana | Modelo mais usado | % da cota semanal usada | Vezes que atingi o limite de 5h | Gasto na API (US$) | Observação |
+|---|---|---|---|---|---|
+| 01/12 a 07/12 | Opus 5.5 (padrão) | | | — | |
 
 ## Banco de erros da IA (C12: senso crítico)
-| Data | Nível | O que a IA errou | Como foi percebido | Como evitar |
+Uma linha por erro. É a fonte para o E30.6 e o E100.5.
+
+| Data | Nível / exercício | O que a IA errou | Como percebi | Como evitar |
 |---|---|---|---|---|
 | | | | | |
 
 ## Diário
-<!-- Uma entrada por sessão de estudo. Copie o modelo abaixo. -->
+Uma linha por sessão, a mais recente no topo. Formato: **data** · nível/exercícios · tempo · o que aprendi · próximo passo.
 
-### AAAA-MM-DD · Nível __ · Exercício __
-- **Atividades:**
-- **Aprendizados:**
-- **Erros (próprios e da IA):**
-- **Consumo:** (`/usage`)
-- **Próximo passo:**
-
----
+- **2026-12-01** · Nível 0, E0.1 a E0.5 · tempo: __ · aprendi: __ · próximo: completar as pendências do Nível 0 (marcadas com ⚠️ no módulo)

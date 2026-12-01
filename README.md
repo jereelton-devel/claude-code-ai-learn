@@ -47,7 +47,7 @@ Leia o diagrama de cima para baixo. Cada camada se apoia na anterior. As extens�
 ### 1. Para aprender (comece aqui)
 1. Leia [`claude-ai-cost.md`](claude-ai-cost.md) para entender custos e limites.
 2. Leia [`claude-ai-learn.md`](claude-ai-learn.md) para ter uma visão geral de todos os recursos.
-3. Siga o curso a partir de [`course/README.md`](course/README.md), nível por nível, registrando tudo em [`course/progresso.md`](course/progresso.md).
+3. Siga o curso a partir de [`course/README.md`](course/README.md), nível por nível, respondendo nos próprios módulos e acompanhando o andamento em [`course/progresso.md`](course/progresso.md).
 
 ### 2. Para usar os boilerplates num projeto
 ```bash

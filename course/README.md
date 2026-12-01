@@ -23,7 +23,7 @@
 
 ## Arquivos do curso
 - [`projeto-pratico.md`](projeto-pratico.md): o projeto **TaskFlow**, que você constrói e evolui do nível 0 ao 100.
-- [`progresso.md`](progresso.md): checklist de progresso e diário de estudo. **Preencha sempre.**
+- [`progresso.md`](progresso.md): painel geral, registro de consumo, banco de erros da IA e diário de sessões. É só o resumo: as respostas ficam nos módulos.
 - [`avaliacao.md`](avaliacao.md): rubrica de proficiência e autoavaliação por nível.
 
 ## Como estudar (método)
@@ -31,8 +31,33 @@
 2. **Pratique** os exercícios na ordem, sempre no projeto TaskFlow ou num repositório de testes.
 3. **Entregue** o entregável do nível (commit com a tag `nivel-XX`).
 4. **Avalie-se** com os critérios de aprovação e a rubrica em `avaliacao.md`.
-5. **Registre** no `progresso.md`: o que aprendeu, o que errou e quantos tokens ou quanto da cota gastou.
+5. **Registre:** responda nos blocos ✍️ do módulo e atualize o `progresso.md` (painel, consumo, erros da IA, diário). Veja [Como responder](#como-responder).
 6. **Revise** antes de avançar: explique o nível em voz alta, ou para o Claude, em 2 minutos.
+
+## Como responder
+Cada coisa tem um único lugar:
+
+| O quê | Onde |
+|---|---|
+| Resposta de um exercício | No próprio módulo, no bloco **✍️ Resposta** logo abaixo do enunciado |
+| Pergunta de verificação, explicações e autoavaliação | No fim do módulo, na seção **✍️ Fechamento do nível** |
+| Painel, consumo semanal, erros da IA e diário de sessões | [`progresso.md`](progresso.md) |
+
+Regras para responder:
+- Escreva **depois dos dois-pontos** de cada campo e preencha as tabelas. Campos com ⚠️ estão pendentes.
+- Escreva **com suas palavras** primeiro. A saída do comando é a evidência, não a resposta.
+- Cole saídas longas dentro de um bloco recolhível, para não poluir a página:
+
+  ````markdown
+  <details><summary>Saída do /context</summary>
+
+  ```text
+  (cole aqui)
+  ```
+  </details>
+  ````
+- Nunca cole segredos (chaves de API, tokens, senhas). Este repositório pode ser público.
+- Marque um critério de aprovação `[x]` só quando a evidência estiver nas respostas.
 
 ## Regras do treinamento
 - 🧠 **Você é o engenheiro; a IA é a ferramenta.** Leia e entenda todo código antes de aceitá-lo.
@@ -40,7 +65,7 @@
 - 💰 **Custo também é aprendizado.** Anote o consumo (`/usage`) e busque fazer mais com menos.
 - 📝 **Commits pequenos e frequentes**: é possível desfazer qualquer passo.
 - 🔒 **Segurança sempre**: nunca coloque segredos em prompts, código ou commits.
-- 🔁 **Errou? Ótimo.** Registre o erro no diário: é o que mais ensina.
+- 🔁 **Errou? Ótimo.** Registre o erro no banco de erros do `progresso.md`: é o que mais ensina.
 
 ## Uso da cota do plano Pro
 | Níveis | Consumo esperado | Dica |

@@ -28,7 +28,8 @@ Avalie-se ao final de cada nível (de 1 a 5) em cada competência. Seja honesto:
 | C11 | Automação, CI e governança | 100 | 3 | 4 |
 | C12 | **Senso crítico sobre a IA** (detectar erros, não aceitar sem verificar) | todos | 3 | 5 |
 
-## Ficha de autoavaliação (copie para o `progresso.md` a cada nível)
+## Ficha de autoavaliação
+A autoavaliação de cada nível fica na seção **✍️ Fechamento do nível**, no fim do módulo. Para uma visão completa, use a ficha abaixo:
 ```
 Nível: __  Data: ____
 C1 _ C2 _ C3 _ C4 _ C5 _ C6 _ C7 _ C8 _ C9 _ C10 _ C11 _ C12 _
